@@ -6,7 +6,7 @@ The admin site is at https://fablabs.ch/admin/
 
 ### Adding a Space (FabLab)
 
-1. Fill in the standard attributes as accuratly as possible.
+1. Fill in the standard attributes as accurately as possible.
 2. Upload logo
 3. Save
 4. Generate marker from logo
@@ -31,7 +31,7 @@ Select the spaces in the list view and then on the bottom choose "Generate marke
 ### Adding a Resource (machine)
 
 0. Check if already available -> got to add to space
-1. Fill in the standard attributes as accuratly as possible.
+1. Fill in the standard attributes as accurately as possible.
 2. Upload Image (dimensions should be compatible with a ratio of 320x250)
 3. Save
 
@@ -48,7 +48,7 @@ Select the spaces in the list view and then on the bottom choose "Generate marke
 
 1. Choose a Space
 2. Choose a Resource
-3. Optionaly provide custom data
+3. Optionally provide custom data
 
 - **Custom data:** A JSON file, currently supported keys by frontend for type "laser"
 ```json
@@ -63,13 +63,15 @@ Select the spaces in the list view and then on the bottom choose "Generate marke
 ### News
 
 Provide a facebook page name or a twitter username in the space attribut's (no # or url, only name!)
+1. Optionally specify a filter regex in custom data `"twitter_filter": "#\\w*"`
+2. Optionally specify a filter regex in custom data `"facebook_filter": "#\\w*"`
 
 ### Events
 
 1. Provide a URL to an ics file in the space
-2. Optionaly specifiy a filter regex in custom data `"events_ics_filter": "#\\w*"`
+2. Optionally specify a filter regex in custom data `"events_ics_filter": "#\\w*"`
 
-If the filter is present, then only events which's "desription" content match the regex will be imported.
+If the filter is present, then only events which's "description" content match the regex will be imported.
 
 Mapping between iCal format
 - dates, summary, description
